@@ -2,16 +2,47 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>PLUSWIN HALL OSAKA</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<!-- www.pluswin-hall.com に来た人を PLUSWIN HALL OSAKA の新しいページへ案内 -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLUSWIN HALL OSAKA — 施設概要・平面図・アクセス・レンタル料金 | PLUSWIN</title>
+<meta name="description" content="PLUSWIN HALL OSAKA（大阪市中央区宗右衛門町）の施設概要、座席平面図、アクセス、レンタル料金表、お問い合わせフォーム。">
+<!-- www.pluswin-hall.com shows the hall page of www.pluswin.net under this address.
+     One source: https://www.pluswin.net/hall.html (edit it in the pluswin-site repo).
+     Search engines: that address is the canonical one. -->
 <link rel="canonical" href="https://www.pluswin.net/hall.html">
-<meta http-equiv="refresh" content="0; url=https://www.pluswin.net/hall.html">
-<script>location.replace("https://www.pluswin.net/hall.html" + location.search);</script>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0d;color:#eee;font:15px/1.7 system-ui,-apple-system,"Hiragino Sans",sans-serif;text-align:center}a{color:#ff4b2b}</style>
+<meta property="og:title" content="PLUSWIN HALL OSAKA — 施設概要・平面図・アクセス・レンタル料金 | PLUSWIN">
+<meta property="og:description" content="PLUSWIN HALL OSAKA（大阪市中央区宗右衛門町）の施設概要、座席平面図、アクセス、レンタル料金表、お問い合わせフォーム。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.pluswin.net/hall.html">
+<meta property="og:image" content="https://www.pluswin.net/assets/img/hall/stage-clean.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://www.pluswin.net/assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://www.pluswin.net">
+<script>(function(){var t=null;try{t=new URLSearchParams(location.search).get("theme")}catch(e){}
+if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("pluswin.theme")}catch(e){}}
+document.documentElement.style.background=t==="dark"?"#08080a":"#f4f2ed";})();</script>
+<script>
+(function () {
+  var SRC = "https://www.pluswin.net/hall.html";
+  function away() { location.replace(SRC + location.search + location.hash); }
+  /* very slow connections: browsers may skip scripts written below, so open the page itself */
+  try { var c = navigator.connection; if (c && /(^|-)2g$/.test(c.effectiveType || "")) { away(); return; } } catch (e) {}
+  if (!window.fetch || !window.URLSearchParams) { away(); return; }
+  fetch(SRC, { credentials: "omit" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function (html) {
+      if (!/<head[^>]*>/i.test(html)) throw new Error("bad page");
+      html = html.replace(/<head([^>]*)>/i,
+        '<head$1>\n<base href="https://www.pluswin.net/">\n<script src="https://www.pluswin.net/assets/js/mirror.js?v=20261216a"><\/script>');
+      document.open();
+      document.write(html);
+      document.close();
+    })
+    .catch(away);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://www.pluswin.net/hall.html"></noscript>
 </head>
 <body>
-<p>PLUSWIN HALL OSAKA<br><a href="https://www.pluswin.net/hall.html">新しいページへ移動します → こちら</a></p>
+<noscript><p><a href="https://www.pluswin.net/hall.html">PLUSWIN HALL OSAKA</a></p></noscript>
 </body>
 </html>
